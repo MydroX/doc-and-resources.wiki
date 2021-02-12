@@ -2,7 +2,8 @@
 
 ## Explanation schemes of K8S
 
-![Scheme about core of K8S](https://github.com/MydroX/doc-and-resources/blob/master/gif/k8s_scheme_core.gif)
+<img alt="Scheme about core of K8S" src="https://github.com/MydroX/doc-and-resources/blob/master/gif/k8s_scheme_core.gif" style="max-width: 400px"
+![]()
 
 ![Scheme about k8s deployment](https://github.com/MydroX/doc-and-resources/blob/master/gif/k8s_scheme.gif)
 
